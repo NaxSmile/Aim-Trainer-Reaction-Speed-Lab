@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AimLab</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500&display=swap"
+    />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>
+        <button type="button" id="home-button" aria-label="Home"><img src="/logo.png" alt="" width="40" height="40" />AimLab</button>
+      </h1>
+      <nav id="mode-menu" aria-label="Game mode"></nav>
+      <div class="tools">
+        <button type="button" id="history-toggle" aria-pressed="false"><kbd>H</kbd>History</button>
+        <button type="button" id="settings-toggle" aria-pressed="false"><kbd>S</kbd>Settings</button>
+        <button type="button" id="sound-toggle"><kbd>M</kbd>Sound on</button>
+      </div>
+    </header>
+
+    <section id="home" class="home-screen" hidden></section>
+
+    <section id="progress" class="home-screen progress" hidden></section>
+
+    <section id="stats" class="stats"></section>
+
+    <main class="arena">
+      <canvas id="arena-canvas"></canvas>
+      <div id="prompt" class="prompt">
+        <h2></h2>
+        <p></p>
+        <small>The first click captures your mouse. Esc releases it.</small>
+      </div>
+      <section id="results" class="overlay results" hidden></section>
+      <section id="history" class="overlay history" hidden></section>
+      <section id="settings" class="overlay settings" hidden></section>
+    </main>
+
+    <footer class="keys">
+      <span><kbd>0</kbd>home</span>
+      <span><kbd>1–5</kbd>mode</span>
+      <span><kbd>P</kbd>progress</span>
+      <span><kbd>Esc</kbd>stop</span>
+      <span><kbd>R</kbd>play again</span>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
